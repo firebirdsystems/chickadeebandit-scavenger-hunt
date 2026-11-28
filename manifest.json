@@ -145,6 +145,9 @@
       ]
     }
   },
+  "file_acls": {
+    "read": "rows"
+  },
   "file_columns": {
     "submissions": { "columns": ["photo_file_id", "thumb_file_id"] }
   },
